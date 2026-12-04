@@ -1,0 +1,13 @@
+patient_id,condition,age,sex,notes
+P1,asthma,45,FEMALE,Uses inhaler daily. No pregnancy.
+P2,asthma,12,MALE,Allergic to pollen. Seasonal wheeze.
+P3,asthma,70,MALE,Also has chronic cough. Former smoker.
+P4,asthma,30,FEMALE,Currently pregnant. Mild asthma.
+P5,chronic obstructive pulmonary disease,68,MALE,Chronic cough and breathlessness. Current smoker.
+P6,chronic obstructive pulmonary disease,75,FEMALE,Oxygen therapy at home. No history of asthma.
+P7,chronic obstructive pulmonary disease,55,MALE,Frequent exacerbations. Uses inhaled steroids.
+P8,type 2 diabetes,52,MALE,Metformin treated. No history of heart failure.
+P9,type 2 diabetes,38,FEMALE,Obesity. Insulin resistance. Breastfeeding.
+P10,type 2 diabetes,66,FEMALE,Kidney disease. Takes insulin.
+P11,hypertension,60,MALE,Takes amlodipine. No diabetes.
+P12,hypertension,29,FEMALE,Newly diagnosed. Pregnant.
